@@ -1,0 +1,28 @@
+{
+  "total_downloaded_mb": 61.74,
+  "total_images": 1830,
+  "class_counts": {
+    "apple": 32,
+    "banana": 71,
+    "grapes": 23,
+    "mango": 10,
+    "orange": 29,
+    "pomegranate": 29,
+    "strawberry": 27,
+    "watermelon": 49,
+    "pizza": 120,
+    "burger": 120,
+    "fried_chicken": 120,
+    "french_fries": 120,
+    "spaghetti": 120,
+    "salad": 120,
+    "omelette": 120,
+    "sushi": 120,
+    "falafel": 120,
+    "hummus": 120,
+    "baklava": 120,
+    "samosa": 120,
+    "not_food": 120
+  },
+  "budget_hit": false
+}
