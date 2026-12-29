@@ -1,0 +1,362 @@
+[
+  {
+    "file": "parity_00_apple.jpg",
+    "true_class": "apple",
+    "top3": [
+      {
+        "id": "apple",
+        "prob": 0.96788
+      },
+      {
+        "id": "grapes",
+        "prob": 0.00703
+      },
+      {
+        "id": "mango",
+        "prob": 0.00672
+      }
+    ]
+  },
+  {
+    "file": "parity_01_baklava.jpg",
+    "true_class": "baklava",
+    "top3": [
+      {
+        "id": "baklava",
+        "prob": 0.87937
+      },
+      {
+        "id": "omelette",
+        "prob": 0.09533
+      },
+      {
+        "id": "spaghetti",
+        "prob": 0.00905
+      }
+    ]
+  },
+  {
+    "file": "parity_02_banana.jpg",
+    "true_class": "banana",
+    "top3": [
+      {
+        "id": "banana",
+        "prob": 0.74057
+      },
+      {
+        "id": "french_fries",
+        "prob": 0.17589
+      },
+      {
+        "id": "mango",
+        "prob": 0.0222
+      }
+    ]
+  },
+  {
+    "file": "parity_03_burger.jpg",
+    "true_class": "burger",
+    "top3": [
+      {
+        "id": "burger",
+        "prob": 0.85809
+      },
+      {
+        "id": "french_fries",
+        "prob": 0.10868
+      },
+      {
+        "id": "watermelon",
+        "prob": 0.00569
+      }
+    ]
+  },
+  {
+    "file": "parity_04_falafel.jpg",
+    "true_class": "falafel",
+    "top3": [
+      {
+        "id": "falafel",
+        "prob": 0.98527
+      },
+      {
+        "id": "baklava",
+        "prob": 0.00399
+      },
+      {
+        "id": "pomegranate",
+        "prob": 0.00247
+      }
+    ]
+  },
+  {
+    "file": "parity_05_french_fries.jpg",
+    "true_class": "french_fries",
+    "top3": [
+      {
+        "id": "french_fries",
+        "prob": 0.93575
+      },
+      {
+        "id": "watermelon",
+        "prob": 0.01234
+      },
+      {
+        "id": "mango",
+        "prob": 0.01058
+      }
+    ]
+  },
+  {
+    "file": "parity_06_fried_chicken.jpg",
+    "true_class": "fried_chicken",
+    "top3": [
+      {
+        "id": "fried_chicken",
+        "prob": 0.62854
+      },
+      {
+        "id": "samosa",
+        "prob": 0.32113
+      },
+      {
+        "id": "omelette",
+        "prob": 0.01411
+      }
+    ]
+  },
+  {
+    "file": "parity_07_grapes.jpg",
+    "true_class": "grapes",
+    "top3": [
+      {
+        "id": "grapes",
+        "prob": 0.94219
+      },
+      {
+        "id": "pomegranate",
+        "prob": 0.02121
+      },
+      {
+        "id": "sushi",
+        "prob": 0.01064
+      }
+    ]
+  },
+  {
+    "file": "parity_08_hummus.jpg",
+    "true_class": "hummus",
+    "top3": [
+      {
+        "id": "hummus",
+        "prob": 0.6311
+      },
+      {
+        "id": "baklava",
+        "prob": 0.22371
+      },
+      {
+        "id": "omelette",
+        "prob": 0.13652
+      }
+    ]
+  },
+  {
+    "file": "parity_09_mango.jpg",
+    "true_class": "mango",
+    "top3": [
+      {
+        "id": "mango",
+        "prob": 0.86745
+      },
+      {
+        "id": "orange",
+        "prob": 0.04144
+      },
+      {
+        "id": "banana",
+        "prob": 0.02223
+      }
+    ]
+  },
+  {
+    "file": "parity_10_not_food.jpg",
+    "true_class": "not_food",
+    "top3": [
+      {
+        "id": "not_food",
+        "prob": 0.81418
+      },
+      {
+        "id": "pomegranate",
+        "prob": 0.03979
+      },
+      {
+        "id": "strawberry",
+        "prob": 0.02277
+      }
+    ]
+  },
+  {
+    "file": "parity_11_omelette.jpg",
+    "true_class": "omelette",
+    "top3": [
+      {
+        "id": "omelette",
+        "prob": 0.98802
+      },
+      {
+        "id": "baklava",
+        "prob": 0.00526
+      },
+      {
+        "id": "burger",
+        "prob": 0.00161
+      }
+    ]
+  },
+  {
+    "file": "parity_12_orange.jpg",
+    "true_class": "orange",
+    "top3": [
+      {
+        "id": "orange",
+        "prob": 0.96836
+      },
+      {
+        "id": "not_food",
+        "prob": 0.00519
+      },
+      {
+        "id": "spaghetti",
+        "prob": 0.00442
+      }
+    ]
+  },
+  {
+    "file": "parity_13_pizza.jpg",
+    "true_class": "pizza",
+    "top3": [
+      {
+        "id": "pizza",
+        "prob": 0.97376
+      },
+      {
+        "id": "pomegranate",
+        "prob": 0.01578
+      },
+      {
+        "id": "hummus",
+        "prob": 0.00378
+      }
+    ]
+  },
+  {
+    "file": "parity_14_pomegranate.jpg",
+    "true_class": "pomegranate",
+    "top3": [
+      {
+        "id": "pomegranate",
+        "prob": 0.88955
+      },
+      {
+        "id": "grapes",
+        "prob": 0.02166
+      },
+      {
+        "id": "apple",
+        "prob": 0.01519
+      }
+    ]
+  },
+  {
+    "file": "parity_15_salad.jpg",
+    "true_class": "salad",
+    "top3": [
+      {
+        "id": "salad",
+        "prob": 0.97874
+      },
+      {
+        "id": "falafel",
+        "prob": 0.00504
+      },
+      {
+        "id": "pomegranate",
+        "prob": 0.00413
+      }
+    ]
+  },
+  {
+    "file": "parity_16_samosa.jpg",
+    "true_class": "samosa",
+    "top3": [
+      {
+        "id": "samosa",
+        "prob": 0.91948
+      },
+      {
+        "id": "baklava",
+        "prob": 0.0431
+      },
+      {
+        "id": "fried_chicken",
+        "prob": 0.01951
+      }
+    ]
+  },
+  {
+    "file": "parity_17_spaghetti.jpg",
+    "true_class": "spaghetti",
+    "top3": [
+      {
+        "id": "spaghetti",
+        "prob": 0.97749
+      },
+      {
+        "id": "baklava",
+        "prob": 0.00494
+      },
+      {
+        "id": "omelette",
+        "prob": 0.00272
+      }
+    ]
+  },
+  {
+    "file": "parity_18_strawberry.jpg",
+    "true_class": "strawberry",
+    "top3": [
+      {
+        "id": "strawberry",
+        "prob": 0.98223
+      },
+      {
+        "id": "falafel",
+        "prob": 0.00395
+      },
+      {
+        "id": "fried_chicken",
+        "prob": 0.00233
+      }
+    ]
+  },
+  {
+    "file": "parity_19_sushi.jpg",
+    "true_class": "sushi",
+    "top3": [
+      {
+        "id": "sushi",
+        "prob": 0.97641
+      },
+      {
+        "id": "baklava",
+        "prob": 0.01452
+      },
+      {
+        "id": "samosa",
+        "prob": 0.00262
+      }
+    ]
+  }
+]

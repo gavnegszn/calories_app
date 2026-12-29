@@ -1,0 +1,35 @@
+name: sahni
+description: "صحني - تطبيق تغذية متكامل للتعرف على الأطعمة وحساب السعرات بدون إنترنت"
+publish_to: 'none'
+version: 2.0.0+2
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  tflite_flutter: ^0.12.1
+  image_picker: ^1.2.4
+  image: ^4.8.0
+  shared_preferences: ^2.5.5
+  sqflite: ^2.4.6
+  path_provider: ^2.1.6
+  intl: ^0.20.3
+  crypto: ^3.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  sqflite_common_ffi: ^2.4.7
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/model.tflite
+    - assets/model_v4.tflite
+    - assets/labels.json
+    - assets/nutrition.json
+    - assets/usda_catalog.json

@@ -1,0 +1,13 @@
+{
+  "version": "v3",
+  "promoted": false,
+  "kept_v2": {
+    "top1": 89.39,
+    "macro_f1": 91.19
+  },
+  "v3_tta_test": {
+    "top1": 89.07,
+    "top3": 95.82,
+    "macro_f1": 90.62
+  }
+}

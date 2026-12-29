@@ -1,0 +1,183 @@
+{
+  "total_images": 2071,
+  "num_classes": 21,
+  "split": {
+    "train": 1449,
+    "val": 311,
+    "test": 311
+  },
+  "confidence_threshold": 0.53,
+  "keras_test": {
+    "top1": 87.14,
+    "top3": 95.5,
+    "macro_f1": 88.63
+  },
+  "tflite_comparison": {
+    "fp32": {
+      "file": "model_fp32.tflite",
+      "size_mb": 11.45,
+      "top1": 87.14,
+      "top3": 95.5,
+      "macro_f1": 88.63,
+      "avg_latency_ms": 10.48
+    },
+    "fp16": {
+      "file": "model_fp16.tflite",
+      "size_mb": 5.82,
+      "top1": 87.14,
+      "top3": 95.5,
+      "macro_f1": 88.63,
+      "avg_latency_ms": 10.93
+    },
+    "dynamic_int8": {
+      "file": "model_dynamic_int8.tflite",
+      "size_mb": 3.18,
+      "top1": 87.46,
+      "top3": 95.5,
+      "macro_f1": 88.87,
+      "avg_latency_ms": 85.24
+    }
+  },
+  "selected_tflite": "dynamic_int8",
+  "per_class_report": {
+    "apple": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 8.0
+    },
+    "baklava": {
+      "precision": 0.7083333333333334,
+      "recall": 0.9444444444444444,
+      "f1-score": 0.8095238095238095,
+      "support": 18.0
+    },
+    "banana": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "burger": {
+      "precision": 0.8823529411764706,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.8571428571428571,
+      "support": 18.0
+    },
+    "falafel": {
+      "precision": 0.7222222222222222,
+      "recall": 0.7222222222222222,
+      "f1-score": 0.7222222222222222,
+      "support": 18.0
+    },
+    "french_fries": {
+      "precision": 0.8888888888888888,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.8888888888888888,
+      "support": 18.0
+    },
+    "fried_chicken": {
+      "precision": 0.8,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.8421052631578947,
+      "support": 18.0
+    },
+    "grapes": {
+      "precision": 0.8888888888888888,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.8888888888888888,
+      "support": 9.0
+    },
+    "hummus": {
+      "precision": 0.8181818181818182,
+      "recall": 0.5,
+      "f1-score": 0.6206896551724138,
+      "support": 18.0
+    },
+    "mango": {
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "f1-score": 0.9230769230769231,
+      "support": 6.0
+    },
+    "not_food": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 18.0
+    },
+    "omelette": {
+      "precision": 0.7,
+      "recall": 0.7777777777777778,
+      "f1-score": 0.7368421052631579,
+      "support": 18.0
+    },
+    "orange": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 10.0
+    },
+    "pizza": {
+      "precision": 0.9,
+      "recall": 1.0,
+      "f1-score": 0.9473684210526315,
+      "support": 18.0
+    },
+    "pomegranate": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 9.0
+    },
+    "salad": {
+      "precision": 0.8235294117647058,
+      "recall": 0.7777777777777778,
+      "f1-score": 0.8,
+      "support": 18.0
+    },
+    "samosa": {
+      "precision": 0.8461538461538461,
+      "recall": 0.6111111111111112,
+      "f1-score": 0.7096774193548387,
+      "support": 18.0
+    },
+    "spaghetti": {
+      "precision": 1.0,
+      "recall": 0.9444444444444444,
+      "f1-score": 0.9714285714285714,
+      "support": 18.0
+    },
+    "strawberry": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 11.0
+    },
+    "sushi": {
+      "precision": 0.85,
+      "recall": 0.9444444444444444,
+      "f1-score": 0.8947368421052632,
+      "support": 18.0
+    },
+    "watermelon": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "accuracy": 0.8713826366559485,
+    "macro avg": {
+      "precision": 0.889794962273954,
+      "recall": 0.8915343915343915,
+      "f1-score": 0.8863138984418267,
+      "support": 311.0
+    },
+    "weighted avg": {
+      "precision": 0.8747806477615444,
+      "recall": 0.8713826366559485,
+      "f1-score": 0.8680055644182876,
+      "support": 311.0
+    }
+  }
+}

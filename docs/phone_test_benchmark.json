@@ -1,0 +1,36 @@
+{
+  "v2_single_dish": {
+    "model": "model_v2_fp16.tflite",
+    "num_images": 40,
+    "top1": 85.0,
+    "top3": 95.0,
+    "macro_f1": 89.07,
+    "per_class_recall": {
+      "burger": 100.0,
+      "french_fries": 80.0,
+      "fried_chicken": 80.0,
+      "omelette": 80.0,
+      "pizza": 100.0,
+      "salad": 100.0,
+      "spaghetti": 80.0,
+      "sushi": 60.0
+    }
+  },
+  "v4_multi_item": {
+    "model": "model_v4_multilabel_fp16.tflite",
+    "num_images": 40,
+    "top1": 85.0,
+    "top3": 97.5,
+    "macro_f1": 90.21,
+    "per_class_recall": {
+      "burger": 100.0,
+      "french_fries": 80.0,
+      "fried_chicken": 80.0,
+      "omelette": 80.0,
+      "pizza": 100.0,
+      "salad": 100.0,
+      "spaghetti": 80.0,
+      "sushi": 60.0
+    }
+  }
+}

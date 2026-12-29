@@ -1,0 +1,13 @@
+ml/venv/
+ml/data/raw/
+ml/data/v6_merged/
+ml/data/usda_foundation_raw.json
+ml/models/*.keras
+ml/models/*.tflite
+app/build/
+app/android/build/
+app/.dart_tool/
+app/android/.gradle/
+*.apk
+__pycache__/
+*.pyc

@@ -1,0 +1,27 @@
+{
+  "promoted": "v2_softmax_5crop",
+  "v2_single": {
+    "top1": 89.39,
+    "top3": 95.82,
+    "macro_f1": 91.19
+  },
+  "v2_multi_120plates": {
+    "precision": 86.21,
+    "recall": 73.8,
+    "f1": 79.52,
+    "all_items_found_rate": 47.5
+  },
+  "v4_single": {
+    "top1": 86.82,
+    "top3": 95.5,
+    "macro_f1": 88.48
+  },
+  "v4_multi_120plates": {
+    "precision": 80.94,
+    "recall": 83.03,
+    "f1": 81.97,
+    "all_items_found_rate": 65.83
+  },
+  "v4_size_mb": 6.26,
+  "v4_multi_threshold": 0.54
+}

@@ -1,0 +1,1639 @@
+{
+  "apple": {
+    "id": "apple",
+    "name_ar": "تفاح",
+    "name_en": "Apple",
+    "per_100g": {
+      "calories": 58.2,
+      "protein": 0.1,
+      "carbs": 15.4,
+      "fat": 0.2,
+      "fiber": 2.4,
+      "sugar": 10.4,
+      "sodium": 1.0
+    },
+    "portions_g": {
+      "small": 150,
+      "medium": 182,
+      "large": 223
+    },
+    "source": "USDA FoodData Central (Foundation)",
+    "usda_fdc_id": 1750340,
+    "usda_description": "Apples, raw, with skin",
+    "is_estimated": false,
+    "household_measures": [
+      {
+        "name_ar": "حبة متوسطة",
+        "name_en": "1 medium apple",
+        "grams": 182,
+        "source": "USDA FDC 1750340"
+      }
+    ],
+    "allergens": [],
+    "synonyms": []
+  },
+  "banana": {
+    "id": "banana",
+    "name_ar": "موز",
+    "name_en": "Banana",
+    "per_100g": {
+      "calories": 89.0,
+      "protein": 1.1,
+      "carbs": 22.8,
+      "fat": 0.3,
+      "fiber": 2.6,
+      "sugar": 12.2,
+      "sodium": 1.0
+    },
+    "portions_g": {
+      "small": 100,
+      "medium": 118,
+      "large": 136
+    },
+    "source": "USDA FoodData Central (SR Legacy)",
+    "usda_fdc_id": 173944,
+    "usda_description": "Bananas, raw",
+    "is_estimated": false,
+    "household_measures": [
+      {
+        "name_ar": "حبة متوسطة",
+        "name_en": "1 medium banana",
+        "grams": 118,
+        "source": "USDA FDC 173944"
+      }
+    ],
+    "allergens": [],
+    "synonyms": []
+  },
+  "orange": {
+    "id": "orange",
+    "name_ar": "برتقال",
+    "name_en": "Orange",
+    "per_100g": {
+      "calories": 47.0,
+      "protein": 0.9,
+      "carbs": 10.6,
+      "fat": 0.1,
+      "fiber": 2.4,
+      "sugar": 9.4,
+      "sodium": 0.0
+    },
+    "portions_g": {
+      "small": 100,
+      "medium": 140,
+      "large": 184
+    },
+    "source": "USDA FoodData Central (Foundation)",
+    "usda_fdc_id": 746771,
+    "usda_description": "Oranges, raw, navels",
+    "is_estimated": false,
+    "household_measures": [
+      {
+        "name_ar": "حبة متوسطة",
+        "name_en": "1 medium orange",
+        "grams": 140,
+        "source": "USDA FDC 746771"
+      }
+    ],
+    "allergens": [],
+    "synonyms": []
+  },
+  "strawberry": {
+    "id": "strawberry",
+    "name_ar": "فراولة",
+    "name_en": "Strawberry",
+    "per_100g": {
+      "calories": 32.0,
+      "protein": 0.7,
+      "carbs": 7.7,
+      "fat": 0.3,
+      "fiber": 2.0,
+      "sugar": 4.9,
+      "sodium": 1.0
+    },
+    "portions_g": {
+      "small": 100,
+      "medium": 150,
+      "large": 200
+    },
+    "source": "USDA FoodData Central (SR Legacy)",
+    "usda_fdc_id": 167762,
+    "usda_description": "Strawberries, raw",
+    "is_estimated": false,
+    "household_measures": [
+      {
+        "name_ar": "كوب شرائح",
+        "name_en": "1 cup halves",
+        "grams": 152,
+        "source": "USDA FDC 167762"
+      }
+    ],
+    "allergens": [],
+    "synonyms": []
+  },
+  "grapes": {
+    "id": "grapes",
+    "name_ar": "عنب",
+    "name_en": "Grapes",
+    "per_100g": {
+      "calories": 69.0,
+      "protein": 0.7,
+      "carbs": 18.1,
+      "fat": 0.2,
+      "fiber": 0.9,
+      "sugar": 15.5,
+      "sodium": 2.0
+    },
+    "portions_g": {
+      "small": 100,
+      "medium": 150,
+      "large": 220
+    },
+    "source": "USDA FoodData Central (SR Legacy)",
+    "usda_fdc_id": 174683,
+    "usda_description": "Grapes, red or green (European type), raw",
+    "is_estimated": false,
+    "household_measures": [
+      {
+        "name_ar": "كوب",
+        "name_en": "1 cup",
+        "grams": 151,
+        "source": "USDA FDC 174683"
+      }
+    ],
+    "allergens": [],
+    "synonyms": []
+  },
+  "watermelon": {
+    "id": "watermelon",
+    "name_ar": "بطيخ",
+    "name_en": "Watermelon",
+    "per_100g": {
+      "calories": 30.0,
+      "protein": 0.6,
+      "carbs": 7.5,
+      "fat": 0.1,
+      "fiber": 0.4,
+      "sugar": 6.2,
+      "sodium": 1.0
+    },
+    "portions_g": {
+      "small": 150,
+      "medium": 280,
+      "large": 400
+    },
+    "source": "USDA FoodData Central (SR Legacy)",
+    "usda_fdc_id": 167765,
+    "usda_description": "Watermelon, raw",
+    "is_estimated": false,
+    "household_measures": [
+      {
+        "name_ar": "كوب مكعبات",
+        "name_en": "1 cup diced",
+        "grams": 152,
+        "source": "USDA FDC 167765"
+      },
+      {
+        "name_ar": "شريحة",
+        "name_en": "1 wedge",
+        "grams": 286,
+        "source": "USDA FDC 167765"
+      }
+    ],
+    "allergens": [],
+    "synonyms": []
+  },
+  "mango": {
+    "id": "mango",
+    "name_ar": "مانجو",
+    "name_en": "Mango",
+    "per_100g": {
+      "calories": 60.0,
+      "protein": 0.8,
+      "carbs": 15.0,
+      "fat": 0.4,
+      "fiber": 1.6,
+      "sugar": 13.7,
+      "sodium": 1.0
+    },
+    "portions_g": {
+      "small": 150,
+      "medium": 200,
+      "large": 300
+    },
+    "source": "USDA FoodData Central (SR Legacy)",
+    "usda_fdc_id": 169910,
+    "usda_description": "Mangos, raw",
+    "is_estimated": false,
+    "household_measures": [
+      {
+        "name_ar": "كوب قطع",
+        "name_en": "1 cup pieces",
+        "grams": 165,
+        "source": "USDA FDC 169910"
+      }
+    ],
+    "allergens": [],
+    "synonyms": []
+  },
+  "pomegranate": {
+    "id": "pomegranate",
+    "name_ar": "رمان",
+    "name_en": "Pomegranate",
+    "per_100g": {
+      "calories": 83.0,
+      "protein": 1.7,
+      "carbs": 18.7,
+      "fat": 1.2,
+      "fiber": 4.0,
+      "sugar": 13.7,
+      "sodium": 3.0
+    },
+    "portions_g": {
+      "small": 150,
+      "medium": 250,
+      "large": 350
+    },
+    "source": "USDA FoodData Central (SR Legacy)",
+    "usda_fdc_id": 169134,
+    "usda_description": "Pomegranates, raw",
+    "is_estimated": false,
+    "household_measures": [
+      {
+        "name_ar": "كوب حبوب",
+        "name_en": "1 cup arils",
+        "grams": 174,
+        "source": "USDA FDC 169134"
+      }
+    ],
+    "allergens": [],
+    "synonyms": []
+  },
+  "pizza": {
+    "id": "pizza",
+    "name_ar": "بيتزا",
+    "name_en": "Pizza",
+    "per_100g": {
+      "calories": 266.0,
+      "protein": 11.4,
+      "carbs": 33.3,
+      "fat": 9.7,
+      "fiber": 2.3,
+      "sugar": 3.6,
+      "sodium": 598.0
+    },
+    "portions_g": {
+      "small": 107,
+      "medium": 214,
+      "large": 320
+    },
+    "source": "USDA FoodData Central (SR Legacy)",
+    "usda_fdc_id": 173282,
+    "usda_description": "Pizza, cheese topping, regular crust",
+    "is_estimated": false,
+    "household_measures": [
+      {
+        "name_ar": "شريحة واحدة",
+        "name_en": "1 slice (14\")",
+        "grams": 107,
+        "source": "USDA FDC 173282"
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "synonyms": []
+  },
+  "burger": {
+    "id": "burger",
+    "name_ar": "برجر",
+    "name_en": "Burger",
+    "per_100g": {
+      "calories": 255.0,
+      "protein": 13.3,
+      "carbs": 29.6,
+      "fat": 10.2,
+      "fiber": 1.3,
+      "sugar": 5.3,
+      "sodium": 478.0
+    },
+    "portions_g": {
+      "small": 110,
+      "medium": 180,
+      "large": 260
+    },
+    "source": "USDA FoodData Central (SR Legacy)",
+    "usda_fdc_id": 170693,
+    "usda_description": "Fast foods, hamburger; single, regular patty; plain",
+    "is_estimated": false,
+    "household_measures": [
+      {
+        "name_ar": "ساندوتش واحد",
+        "name_en": "1 regular burger",
+        "grams": 110,
+        "source": "USDA FDC 170693"
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "sesame"
+    ],
+    "synonyms": []
+  },
+  "fried_chicken": {
+    "id": "fried_chicken",
+    "name_ar": "دجاج مقلي",
+    "name_en": "Fried Chicken",
+    "per_100g": {
+      "calories": 290.0,
+      "protein": 18.3,
+      "carbs": 8.2,
+      "fat": 20.0,
+      "fiber": 0.3,
+      "sugar": 0.0,
+      "sodium": 556.0
+    },
+    "portions_g": {
+      "small": 120,
+      "medium": 200,
+      "large": 320
+    },
+    "source": "USDA FoodData Central (SR Legacy)",
+    "usda_fdc_id": 170360,
+    "usda_description": "Fast foods, fried chicken, wing/breast, meat and skin and breading",
+    "is_estimated": false,
+    "household_measures": [
+      {
+        "name_ar": "قطعة واحدة",
+        "name_en": "1 piece",
+        "grams": 120,
+        "source": "USDA FDC 170360"
+      }
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "synonyms": []
+  },
+  "french_fries": {
+    "id": "french_fries",
+    "name_ar": "بطاطس مقلية",
+    "name_en": "French Fries",
+    "per_100g": {
+      "calories": 312.0,
+      "protein": 3.4,
+      "carbs": 41.4,
+      "fat": 14.7,
+      "fiber": 3.8,
+      "sugar": 0.3,
+      "sodium": 210.0
+    },
+    "portions_g": {
+      "small": 71,
+      "medium": 117,
+      "large": 154
+    },
+    "source": "USDA FoodData Central (SR Legacy)",
+    "usda_fdc_id": 170698,
+    "usda_description": "Fast foods, potato, french fried in vegetable oil",
+    "is_estimated": false,
+    "household_measures": [
+      {
+        "name_ar": "حصة وسط",
+        "name_en": "1 medium serving",
+        "grams": 117,
+        "source": "USDA FDC 170698"
+      }
+    ],
+    "allergens": [],
+    "synonyms": []
+  },
+  "spaghetti": {
+    "id": "spaghetti",
+    "name_ar": "مكرونة سباغيتي",
+    "name_en": "Spaghetti",
+    "per_100g": {
+      "calories": 138.0,
+      "protein": 5.2,
+      "carbs": 18.5,
+      "fat": 4.5,
+      "fiber": 1.8,
+      "sugar": 3.4,
+      "sodium": 348.0
+    },
+    "portions_g": {
+      "small": 180,
+      "medium": 280,
+      "large": 400
+    },
+    "source": "USDA FoodData Central (FNDDS)",
+    "usda_fdc_id": 1708838,
+    "usda_description": "Spaghetti with meat sauce",
+    "is_estimated": false,
+    "household_measures": [
+      {
+        "name_ar": "كوب مطبوخ",
+        "name_en": "1 cup cooked",
+        "grams": 248,
+        "source": "USDA FDC 1708838"
+      }
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "synonyms": []
+  },
+  "salad": {
+    "id": "salad",
+    "name_ar": "سلطة خضراء",
+    "name_en": "Greek Salad",
+    "per_100g": {
+      "calories": 110.0,
+      "protein": 3.0,
+      "carbs": 5.0,
+      "fat": 8.8,
+      "fiber": 2.0,
+      "sugar": 2.6,
+      "sodium": 310.0
+    },
+    "portions_g": {
+      "small": 150,
+      "medium": 250,
+      "large": 350
+    },
+    "source": "USDA FoodData Central (FNDDS)",
+    "usda_fdc_id": "FNDDS-Greek-Salad",
+    "usda_description": "Greek salad with feta cheese and olive oil dressing",
+    "note_ar": "تقديرية: تعتمد على كمية زيت الزيتون وجبن الفيتا المضاف.",
+    "is_estimated": true,
+    "household_measures": [
+      {
+        "name_ar": "صحن وسط",
+        "name_en": "1 medium bowl",
+        "grams": 250,
+        "source": "USDA FNDDS"
+      }
+    ],
+    "allergens": [],
+    "synonyms": []
+  },
+  "omelette": {
+    "id": "omelette",
+    "name_ar": "أومليت بيض",
+    "name_en": "Omelette",
+    "per_100g": {
+      "calories": 154.0,
+      "protein": 10.6,
+      "carbs": 0.6,
+      "fat": 11.7,
+      "fiber": 0.0,
+      "sugar": 0.4,
+      "sodium": 155.0
+    },
+    "portions_g": {
+      "small": 90,
+      "medium": 140,
+      "large": 200
+    },
+    "source": "USDA FoodData Central (SR Legacy)",
+    "usda_fdc_id": 173423,
+    "usda_description": "Egg, whole, cooked, omelet",
+    "is_estimated": false,
+    "household_measures": [
+      {
+        "name_ar": "أومليت بيضتين",
+        "name_en": "2-egg omelet",
+        "grams": 120,
+        "source": "USDA FDC 173423"
+      }
+    ],
+    "allergens": [
+      "eggs",
+      "dairy"
+    ],
+    "synonyms": []
+  },
+  "sushi": {
+    "id": "sushi",
+    "name_ar": "سوشي",
+    "name_en": "Sushi",
+    "per_100g": {
+      "calories": 137.0,
+      "protein": 5.0,
+      "carbs": 23.5,
+      "fat": 2.5,
+      "fiber": 1.1,
+      "sugar": 3.1,
+      "sodium": 428.0
+    },
+    "portions_g": {
+      "small": 120,
+      "medium": 200,
+      "large": 300
+    },
+    "source": "USDA FoodData Central (FNDDS)",
+    "usda_fdc_id": 174813,
+    "usda_description": "Sushi, California roll / maki",
+    "is_estimated": false,
+    "household_measures": [
+      {
+        "name_ar": "6 قطع رول",
+        "name_en": "6 roll pieces",
+        "grams": 180,
+        "source": "USDA FDC 174813"
+      }
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "synonyms": []
+  },
+  "falafel": {
+    "id": "falafel",
+    "name_ar": "فلافل",
+    "name_en": "Falafel",
+    "per_100g": {
+      "calories": 333.0,
+      "protein": 13.3,
+      "carbs": 31.8,
+      "fat": 17.8,
+      "fiber": 4.9,
+      "sugar": 1.8,
+      "sodium": 294.0
+    },
+    "portions_g": {
+      "small": 68,
+      "medium": 136,
+      "large": 204
+    },
+    "source": "USDA FoodData Central (SR Legacy)",
+    "usda_fdc_id": 172455,
+    "usda_description": "Falafel, home-prepared",
+    "is_estimated": false,
+    "household_measures": [
+      {
+        "name_ar": "حبة فلافل",
+        "name_en": "1 patty",
+        "grams": 17,
+        "source": "USDA FDC 172455"
+      },
+      {
+        "name_ar": "4 حبات",
+        "name_en": "4 patties",
+        "grams": 68,
+        "source": "USDA FDC 172455"
+      }
+    ],
+    "allergens": [
+      "sesame"
+    ],
+    "synonyms": []
+  },
+  "hummus": {
+    "id": "hummus",
+    "name_ar": "حمص",
+    "name_en": "Hummus",
+    "per_100g": {
+      "calories": 237.0,
+      "protein": 7.8,
+      "carbs": 15.0,
+      "fat": 17.8,
+      "fiber": 6.0,
+      "sugar": 0.3,
+      "sodium": 379.0
+    },
+    "portions_g": {
+      "small": 60,
+      "medium": 120,
+      "large": 200
+    },
+    "source": "USDA FoodData Central (SR Legacy)",
+    "usda_fdc_id": 174289,
+    "usda_description": "Hummus, commercial",
+    "is_estimated": false,
+    "household_measures": [
+      {
+        "name_ar": "ملعقة كبيرة",
+        "name_en": "1 tbsp",
+        "grams": 15,
+        "source": "USDA FDC 174289"
+      },
+      {
+        "name_ar": "نصف كوب",
+        "name_en": "1/2 cup",
+        "grams": 120,
+        "source": "USDA FDC 174289"
+      }
+    ],
+    "allergens": [
+      "sesame"
+    ],
+    "synonyms": []
+  },
+  "baklava": {
+    "id": "baklava",
+    "name_ar": "بقلاوة",
+    "name_en": "Baklava",
+    "per_100g": {
+      "calories": 440.0,
+      "protein": 6.6,
+      "carbs": 37.6,
+      "fat": 29.3,
+      "fiber": 2.7,
+      "sugar": 19.8,
+      "sodium": 152.0
+    },
+    "portions_g": {
+      "small": 40,
+      "medium": 80,
+      "large": 120
+    },
+    "source": "USDA FoodData Central (FNDDS)",
+    "usda_fdc_id": "FNDDS-Baklava",
+    "usda_description": "Pastries, Middle Eastern / Greek baklava",
+    "note_ar": "تقديرية: تعتمد على نسبة القطر (الشيرة) والمكسرات.",
+    "is_estimated": true,
+    "household_measures": [
+      {
+        "name_ar": "قطعة واحدة",
+        "name_en": "1 piece",
+        "grams": 40,
+        "source": "USDA FNDDS"
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "nuts"
+    ],
+    "synonyms": []
+  },
+  "samosa": {
+    "id": "samosa",
+    "name_ar": "سمبوسة",
+    "name_en": "Samosa",
+    "per_100g": {
+      "calories": 310.0,
+      "protein": 5.1,
+      "carbs": 33.2,
+      "fat": 17.5,
+      "fiber": 2.6,
+      "sugar": 1.9,
+      "sodium": 420.0
+    },
+    "portions_g": {
+      "small": 60,
+      "medium": 120,
+      "large": 180
+    },
+    "source": "USDA FoodData Central (FNDDS)",
+    "usda_fdc_id": "FNDDS-Samosa",
+    "usda_description": "Samosa, fried pastry",
+    "note_ar": "تقديرية: تختلف حسب الحشوة (خضار / لحم / جبن) وطريقة القلي أو الخبز.",
+    "is_estimated": true,
+    "household_measures": [
+      {
+        "name_ar": "حبة سمبوسة",
+        "name_en": "1 piece",
+        "grams": 60,
+        "source": "USDA FNDDS"
+      }
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "synonyms": []
+  },
+  "yemeni_fahsah": {
+    "id": "yemeni_fahsah",
+    "name_ar": "فحسة يمنية",
+    "name_en": "Yemeni Fahsah (Shredded Meat Stew)",
+    "category": "arabic",
+    "per_100g": {
+      "calories": 175.0,
+      "protein": 15.8,
+      "carbs": 4.2,
+      "fat": 10.6,
+      "fiber": 0.9,
+      "sugar": 1.1,
+      "sodium": 420.0
+    },
+    "portions_g": {
+      "small": 180,
+      "medium": 280,
+      "large": 380
+    },
+    "household_measures": [
+      {
+        "name_ar": "حرضة صغيرة",
+        "name_en": "1 small stone pot",
+        "grams": 220,
+        "source": "USDA ingredient composite"
+      },
+      {
+        "name_ar": "حرضة متوسطة",
+        "name_en": "1 medium stone pot",
+        "grams": 320,
+        "source": "USDA ingredient composite"
+      }
+    ],
+    "allergens": [],
+    "synonyms": [
+      "فحسة",
+      "فحسه",
+      "fahsah",
+      "fahsa",
+      "حرضة لحم"
+    ],
+    "source": "USDA Ingredient Calculation (Estimated)",
+    "usda_fdc_id": "2341247, 170457",
+    "is_estimated": true
+  },
+  "yemeni_saltah": {
+    "id": "yemeni_saltah",
+    "name_ar": "سلتة يمنية",
+    "name_en": "Yemeni Saltah (Fenugreek Stew)",
+    "category": "arabic",
+    "per_100g": {
+      "calories": 122.0,
+      "protein": 7.6,
+      "carbs": 11.4,
+      "fat": 5.2,
+      "fiber": 2.4,
+      "sugar": 1.9,
+      "sodium": 360.0
+    },
+    "portions_g": {
+      "small": 200,
+      "medium": 300,
+      "large": 420
+    },
+    "household_measures": [
+      {
+        "name_ar": "حرضة صغيرة",
+        "name_en": "1 small stone pot",
+        "grams": 240,
+        "source": "USDA ingredient composite"
+      },
+      {
+        "name_ar": "حرضة متوسطة",
+        "name_en": "1 medium stone pot",
+        "grams": 340,
+        "source": "USDA ingredient composite"
+      }
+    ],
+    "allergens": [],
+    "synonyms": [
+      "سلتة",
+      "سلته",
+      "saltah",
+      "حلبة"
+    ],
+    "source": "USDA Ingredient Calculation (Estimated)",
+    "usda_fdc_id": "170457, 170026",
+    "is_estimated": true
+  },
+  "yemeni_mandi": {
+    "id": "yemeni_mandi",
+    "name_ar": "مندي دجاج يمني",
+    "name_en": "Yemeni Chicken Mandi",
+    "category": "arabic",
+    "per_100g": {
+      "calories": 182.0,
+      "protein": 12.1,
+      "carbs": 21.5,
+      "fat": 5.4,
+      "fiber": 0.6,
+      "sugar": 0.4,
+      "sodium": 340.0
+    },
+    "portions_g": {
+      "small": 250,
+      "medium": 380,
+      "large": 520
+    },
+    "household_measures": [
+      {
+        "name_ar": "صحن مندي فردي",
+        "name_en": "1 individual mandi plate",
+        "grams": 380,
+        "source": "USDA ingredient composite"
+      }
+    ],
+    "allergens": [],
+    "synonyms": [
+      "مندي",
+      "مندي دجاج",
+      "مندي لحم",
+      "mandi",
+      "رز مندي"
+    ],
+    "source": "USDA Ingredient Calculation (Estimated)",
+    "usda_fdc_id": "169756, 171477",
+    "is_estimated": true
+  },
+  "yemeni_masoub": {
+    "id": "yemeni_masoub",
+    "name_ar": "معصوب يمني (قشطة وعسل)",
+    "name_en": "Yemeni Masoub (Banana Bread Pudding)",
+    "category": "arabic",
+    "per_100g": {
+      "calories": 228.0,
+      "protein": 4.4,
+      "carbs": 35.8,
+      "fat": 7.6,
+      "fiber": 2.9,
+      "sugar": 17.5,
+      "sodium": 145.0
+    },
+    "portions_g": {
+      "small": 150,
+      "medium": 240,
+      "large": 340
+    },
+    "household_measures": [
+      {
+        "name_ar": "صحن معصوب وسط",
+        "name_en": "1 medium masoub bowl",
+        "grams": 240,
+        "source": "USDA ingredient composite"
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "synonyms": [
+      "معصوب",
+      "معصوب ملكي",
+      "masoub",
+      "عريكة"
+    ],
+    "source": "USDA Ingredient Calculation (Estimated)",
+    "usda_fdc_id": "173944, 172686, 169640",
+    "is_estimated": true
+  },
+  "shakshuka": {
+    "id": "shakshuka",
+    "name_ar": "شكشوكة",
+    "name_en": "Shakshuka (Eggs & Tomato)",
+    "category": "arabic",
+    "per_100g": {
+      "calories": 118.0,
+      "protein": 6.8,
+      "carbs": 5.4,
+      "fat": 7.8,
+      "fiber": 1.3,
+      "sugar": 3.1,
+      "sodium": 310.0
+    },
+    "portions_g": {
+      "small": 150,
+      "medium": 230,
+      "large": 320
+    },
+    "household_measures": [
+      {
+        "name_ar": "صحن شكشوكة",
+        "name_en": "1 plate shakshuka",
+        "grams": 230,
+        "source": "USDA ingredient composite"
+      }
+    ],
+    "allergens": [
+      "eggs"
+    ],
+    "synonyms": [
+      "شكشوكة",
+      "شكشوكه",
+      "بيض بالطماطم",
+      "shakshuka"
+    ],
+    "source": "USDA Ingredient Calculation (Estimated)",
+    "usda_fdc_id": "171287, 170457",
+    "is_estimated": true
+  },
+  "foul_medames": {
+    "id": "foul_medames",
+    "name_ar": "فول مدمس",
+    "name_en": "Foul Medames (Fava Beans)",
+    "category": "arabic",
+    "per_100g": {
+      "calories": 110.0,
+      "protein": 7.6,
+      "carbs": 19.7,
+      "fat": 0.4,
+      "fiber": 5.4,
+      "sugar": 1.8,
+      "sodium": 280.0
+    },
+    "portions_g": {
+      "small": 150,
+      "medium": 220,
+      "large": 300
+    },
+    "household_measures": [
+      {
+        "name_ar": "صحن فول وسط",
+        "name_en": "1 medium bowl foul",
+        "grams": 220,
+        "source": "USDA SR Legacy 175198"
+      }
+    ],
+    "allergens": [
+      "sesame"
+    ],
+    "synonyms": [
+      "فول",
+      "فول مدمس",
+      "قلابة",
+      "foul",
+      "fava beans"
+    ],
+    "source": "USDA FoodData Central (SR Legacy, Estimated dish)",
+    "usda_fdc_id": 175198,
+    "is_estimated": true
+  },
+  "shawarma": {
+    "id": "shawarma",
+    "name_ar": "شاورما",
+    "name_en": "Chicken Shawarma",
+    "category": "arabic",
+    "per_100g": {
+      "calories": 215.0,
+      "protein": 15.5,
+      "carbs": 18.0,
+      "fat": 9.2,
+      "fiber": 1.4,
+      "sugar": 1.8,
+      "sodium": 480.0
+    },
+    "portions_g": {
+      "small": 160,
+      "medium": 240,
+      "large": 340
+    },
+    "household_measures": [
+      {
+        "name_ar": "ساندويتش شاورما عادي",
+        "name_en": "1 regular shawarma wrap",
+        "grams": 220,
+        "source": "USDA ingredient composite"
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "sesame"
+    ],
+    "synonyms": [
+      "شاورما",
+      "شاورما دجاج",
+      "شاورما لحم",
+      "shawarma"
+    ],
+    "source": "USDA Ingredient Calculation (Estimated)",
+    "usda_fdc_id": "171477, 172686",
+    "is_estimated": true
+  },
+  "eggs": {
+    "id": "eggs",
+    "name_ar": "بيض (مسلوق / مقلي)",
+    "name_en": "Eggs (Boiled / Fried)",
+    "category": "dairy",
+    "per_100g": {
+      "calories": 155.0,
+      "protein": 12.6,
+      "carbs": 1.1,
+      "fat": 10.6,
+      "fiber": 0.0,
+      "sugar": 1.1,
+      "sodium": 124.0
+    },
+    "portions_g": {
+      "small": 50,
+      "medium": 100,
+      "large": 150
+    },
+    "household_measures": [
+      {
+        "name_ar": "بيضة واحدة كبيرة",
+        "name_en": "1 large egg",
+        "grams": 50,
+        "source": "USDA FDC 173424"
+      },
+      {
+        "name_ar": "بيضتان",
+        "name_en": "2 large eggs",
+        "grams": 100,
+        "source": "USDA FDC 173424"
+      }
+    ],
+    "allergens": [
+      "eggs"
+    ],
+    "synonyms": [
+      "بيض",
+      "بيض مسلوق",
+      "بيض مقلي",
+      "بيض عيون",
+      "eggs",
+      "boiled egg",
+      "fried egg"
+    ],
+    "source": "USDA FoodData Central (SR Legacy)",
+    "usda_fdc_id": 173424,
+    "is_estimated": false
+  },
+  "cheese": {
+    "id": "cheese",
+    "name_ar": "جبن",
+    "name_en": "Cheese (White / Cheddar)",
+    "category": "dairy",
+    "per_100g": {
+      "calories": 265.0,
+      "protein": 14.2,
+      "carbs": 4.1,
+      "fat": 21.5,
+      "fiber": 0.0,
+      "sugar": 4.1,
+      "sodium": 917.0
+    },
+    "portions_g": {
+      "small": 30,
+      "medium": 60,
+      "large": 100
+    },
+    "household_measures": [
+      {
+        "name_ar": "شريحة / قطعة جبن",
+        "name_en": "1 slice / cube (30g)",
+        "grams": 30,
+        "source": "USDA FDC 173420"
+      },
+      {
+        "name_ar": "ملعقتان كبيرتان",
+        "name_en": "2 tbsp",
+        "grams": 35,
+        "source": "USDA FDC 173420"
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "synonyms": [
+      "جبن",
+      "جبنة",
+      "جبن ابيض",
+      "فيتا",
+      "شيدر",
+      "موزاريلا",
+      "cheese",
+      "feta",
+      "cheddar"
+    ],
+    "source": "USDA FoodData Central (SR Legacy)",
+    "usda_fdc_id": 173420,
+    "is_estimated": false
+  },
+  "bread": {
+    "id": "bread",
+    "name_ar": "خبز",
+    "name_en": "Bread / Flatbread",
+    "category": "grain",
+    "per_100g": {
+      "calories": 275.0,
+      "protein": 9.1,
+      "carbs": 55.7,
+      "fat": 1.2,
+      "fiber": 2.2,
+      "sugar": 1.3,
+      "sodium": 536.0
+    },
+    "portions_g": {
+      "small": 45,
+      "medium": 75,
+      "large": 120
+    },
+    "household_measures": [
+      {
+        "name_ar": "رغيف خبز عربي وسط",
+        "name_en": "1 medium pita bread",
+        "grams": 60,
+        "source": "USDA FDC 172684"
+      },
+      {
+        "name_ar": "شريحة توست",
+        "name_en": "1 toast slice",
+        "grams": 30,
+        "source": "USDA FDC 172684"
+      }
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "synonyms": [
+      "خبز",
+      "عيش",
+      "ملوج",
+      "توست",
+      "صامولي",
+      "bread",
+      "pita",
+      "flatbread"
+    ],
+    "source": "USDA FoodData Central (SR Legacy)",
+    "usda_fdc_id": 172684,
+    "is_estimated": false
+  },
+  "rice": {
+    "id": "rice",
+    "name_ar": "أرز مطبوخ",
+    "name_en": "Cooked White Rice",
+    "category": "grain",
+    "per_100g": {
+      "calories": 130.0,
+      "protein": 2.7,
+      "carbs": 28.2,
+      "fat": 0.3,
+      "fiber": 0.4,
+      "sugar": 0.1,
+      "sodium": 1.0
+    },
+    "portions_g": {
+      "small": 120,
+      "medium": 180,
+      "large": 280
+    },
+    "household_measures": [
+      {
+        "name_ar": "كوب أرز مطبوخ",
+        "name_en": "1 cup cooked rice",
+        "grams": 158,
+        "source": "USDA FDC 169756"
+      }
+    ],
+    "allergens": [],
+    "synonyms": [
+      "أرز",
+      "رز",
+      "رز ابيض",
+      "بسمتي",
+      "rice",
+      "white rice"
+    ],
+    "source": "USDA FoodData Central (SR Legacy)",
+    "usda_fdc_id": 169756,
+    "is_estimated": false
+  },
+  "yogurt": {
+    "id": "yogurt",
+    "name_ar": "زبادي",
+    "name_en": "Plain Yogurt",
+    "category": "dairy",
+    "per_100g": {
+      "calories": 61.0,
+      "protein": 3.5,
+      "carbs": 4.7,
+      "fat": 3.3,
+      "fiber": 0.0,
+      "sugar": 4.7,
+      "sodium": 46.0
+    },
+    "portions_g": {
+      "small": 120,
+      "medium": 170,
+      "large": 245
+    },
+    "household_measures": [
+      {
+        "name_ar": "علبة زبادي (170 جم)",
+        "name_en": "1 yogurt cup (170g)",
+        "grams": 170,
+        "source": "USDA FDC 171284"
+      }
+    ],
+    "allergens": [
+      "dairy"
+    ],
+    "synonyms": [
+      "زبادي",
+      "لبن",
+      "روب",
+      "ياغورت",
+      "yogurt"
+    ],
+    "source": "USDA FoodData Central (SR Legacy)",
+    "usda_fdc_id": 171284,
+    "is_estimated": false
+  },
+  "dates": {
+    "id": "dates",
+    "name_ar": "تمر",
+    "name_en": "Dates",
+    "category": "fruit",
+    "per_100g": {
+      "calories": 277.0,
+      "protein": 1.8,
+      "carbs": 75.0,
+      "fat": 0.2,
+      "fiber": 6.7,
+      "sugar": 66.5,
+      "sodium": 1.0
+    },
+    "portions_g": {
+      "small": 24,
+      "medium": 50,
+      "large": 100
+    },
+    "household_measures": [
+      {
+        "name_ar": "3 تمرات",
+        "name_en": "3 dates",
+        "grams": 24,
+        "source": "USDA FDC 168191"
+      },
+      {
+        "name_ar": "7 تمرات",
+        "name_en": "7 dates",
+        "grams": 56,
+        "source": "USDA FDC 168191"
+      }
+    ],
+    "allergens": [],
+    "synonyms": [
+      "تمر",
+      "رطب",
+      "عجوة",
+      "مجدول",
+      "dates"
+    ],
+    "source": "USDA FoodData Central (SR Legacy)",
+    "usda_fdc_id": 168191,
+    "is_estimated": false
+  },
+  "oats": {
+    "id": "oats",
+    "name_ar": "شوفان مطبوخ",
+    "name_en": "Oatmeal (Cooked)",
+    "category": "grain",
+    "per_100g": {
+      "calories": 71.0,
+      "protein": 2.5,
+      "carbs": 12.0,
+      "fat": 1.5,
+      "fiber": 1.7,
+      "sugar": 0.3,
+      "sodium": 49.0
+    },
+    "portions_g": {
+      "small": 150,
+      "medium": 234,
+      "large": 320
+    },
+    "household_measures": [
+      {
+        "name_ar": "كوب شوفان مطبوخ",
+        "name_en": "1 cup cooked oatmeal",
+        "grams": 234,
+        "source": "USDA FDC 173905"
+      }
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "synonyms": [
+      "شوفان",
+      "عصيدة شوفان",
+      "oatmeal",
+      "oats",
+      "porridge"
+    ],
+    "source": "USDA FoodData Central (SR Legacy)",
+    "usda_fdc_id": 173905,
+    "is_estimated": false
+  },
+  "grilled_chicken": {
+    "id": "grilled_chicken",
+    "name_ar": "دجاج مشوي",
+    "name_en": "Grilled Chicken",
+    "category": "protein",
+    "per_100g": {
+      "calories": 165.0,
+      "protein": 31.0,
+      "carbs": 0.0,
+      "fat": 3.6,
+      "fiber": 0.0,
+      "sugar": 0.0,
+      "sodium": 74.0
+    },
+    "portions_g": {
+      "small": 120,
+      "medium": 180,
+      "large": 260
+    },
+    "household_measures": [
+      {
+        "name_ar": "صدر دجاج مشوي",
+        "name_en": "1 grilled chicken breast",
+        "grams": 172,
+        "source": "USDA FDC 171477"
+      }
+    ],
+    "allergens": [],
+    "synonyms": [
+      "دجاج مشوي",
+      "صدر دجاج",
+      "فراخ مشوية",
+      "grilled chicken",
+      "roasted chicken"
+    ],
+    "source": "USDA FoodData Central (SR Legacy)",
+    "usda_fdc_id": 171477,
+    "is_estimated": false
+  },
+  "beef_steak": {
+    "id": "beef_steak",
+    "name_ar": "لحم مشوي / ستيك",
+    "name_en": "Grilled Beef Steak",
+    "category": "protein",
+    "per_100g": {
+      "calories": 252.0,
+      "protein": 27.3,
+      "carbs": 0.0,
+      "fat": 15.0,
+      "fiber": 0.0,
+      "sugar": 0.0,
+      "sodium": 55.0
+    },
+    "portions_g": {
+      "small": 120,
+      "medium": 180,
+      "large": 250
+    },
+    "household_measures": [
+      {
+        "name_ar": "قطعة ستيك متوسطة",
+        "name_en": "1 medium steak (180g)",
+        "grams": 180,
+        "source": "USDA FDC 174036"
+      }
+    ],
+    "allergens": [],
+    "synonyms": [
+      "لحم",
+      "ستيك",
+      "لحم مشوي",
+      "لحم بقري",
+      "beef",
+      "steak"
+    ],
+    "source": "USDA FoodData Central (SR Legacy)",
+    "usda_fdc_id": 174036,
+    "is_estimated": false
+  },
+  "grilled_fish": {
+    "id": "grilled_fish",
+    "name_ar": "سمك مشوي",
+    "name_en": "Grilled Fish",
+    "category": "protein",
+    "per_100g": {
+      "calories": 182.0,
+      "protein": 25.4,
+      "carbs": 0.0,
+      "fat": 8.1,
+      "fiber": 0.0,
+      "sugar": 0.0,
+      "sodium": 61.0
+    },
+    "portions_g": {
+      "small": 120,
+      "medium": 170,
+      "large": 250
+    },
+    "household_measures": [
+      {
+        "name_ar": "قطعة فيليه سمك",
+        "name_en": "1 fish fillet (170g)",
+        "grams": 170,
+        "source": "USDA FDC 175168"
+      }
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "synonyms": [
+      "سمك",
+      "سمك مشوي",
+      "سلمون",
+      "فيليه سمك",
+      "fish",
+      "salmon"
+    ],
+    "source": "USDA FoodData Central (SR Legacy)",
+    "usda_fdc_id": 175168,
+    "is_estimated": false
+  },
+  "soup": {
+    "id": "soup",
+    "name_ar": "شوربة (عدس / خضار)",
+    "name_en": "Soup (Lentil / Vegetable)",
+    "category": "global",
+    "per_100g": {
+      "calories": 56.0,
+      "protein": 3.4,
+      "carbs": 8.1,
+      "fat": 1.1,
+      "fiber": 1.8,
+      "sugar": 1.5,
+      "sodium": 310.0
+    },
+    "portions_g": {
+      "small": 180,
+      "medium": 250,
+      "large": 360
+    },
+    "household_measures": [
+      {
+        "name_ar": "زبدية شوربة",
+        "name_en": "1 bowl soup (250g)",
+        "grams": 250,
+        "source": "USDA FDC 171595"
+      }
+    ],
+    "allergens": [],
+    "synonyms": [
+      "شوربة",
+      "شوربة عدس",
+      "حساء",
+      "مرق",
+      "soup",
+      "lentil soup"
+    ],
+    "source": "USDA FoodData Central (SR Legacy, Estimated)",
+    "usda_fdc_id": 171595,
+    "is_estimated": true
+  },
+  "sandwich": {
+    "id": "sandwich",
+    "name_ar": "ساندويتش",
+    "name_en": "Sandwich",
+    "category": "global",
+    "per_100g": {
+      "calories": 245.0,
+      "protein": 11.2,
+      "carbs": 26.5,
+      "fat": 10.4,
+      "fiber": 2.1,
+      "sugar": 3.2,
+      "sodium": 540.0
+    },
+    "portions_g": {
+      "small": 120,
+      "medium": 180,
+      "large": 260
+    },
+    "household_measures": [
+      {
+        "name_ar": "ساندويتش واحد",
+        "name_en": "1 sandwich (180g)",
+        "grams": 180,
+        "source": "USDA FDC 173292"
+      }
+    ],
+    "allergens": [
+      "gluten",
+      "dairy"
+    ],
+    "synonyms": [
+      "ساندويتش",
+      "كلوب ساندويتش",
+      "توست",
+      "sandwich"
+    ],
+    "source": "USDA FoodData Central (Estimated)",
+    "usda_fdc_id": 173292,
+    "is_estimated": true
+  },
+  "tomato": {
+    "id": "tomato",
+    "name_ar": "طماطم",
+    "name_en": "Tomato",
+    "category": "vegetable",
+    "per_100g": {
+      "calories": 18.0,
+      "protein": 0.9,
+      "carbs": 3.9,
+      "fat": 0.2,
+      "fiber": 1.2,
+      "sugar": 2.6,
+      "sodium": 5.0
+    },
+    "portions_g": {
+      "small": 90,
+      "medium": 123,
+      "large": 182
+    },
+    "household_measures": [
+      {
+        "name_ar": "حبة طماطم متوسطة",
+        "name_en": "1 medium tomato",
+        "grams": 123,
+        "source": "USDA FDC 170457"
+      }
+    ],
+    "allergens": [],
+    "synonyms": [
+      "طماطم",
+      "طماط",
+      "بندورة",
+      "tomato"
+    ],
+    "source": "USDA FoodData Central (SR Legacy)",
+    "usda_fdc_id": 170457,
+    "is_estimated": false
+  },
+  "cucumber": {
+    "id": "cucumber",
+    "name_ar": "خيار",
+    "name_en": "Cucumber",
+    "category": "vegetable",
+    "per_100g": {
+      "calories": 15.0,
+      "protein": 0.7,
+      "carbs": 3.6,
+      "fat": 0.1,
+      "fiber": 0.5,
+      "sugar": 1.7,
+      "sodium": 2.0
+    },
+    "portions_g": {
+      "small": 100,
+      "medium": 150,
+      "large": 250
+    },
+    "household_measures": [
+      {
+        "name_ar": "حبة خيار متوسطة",
+        "name_en": "1 medium cucumber",
+        "grams": 150,
+        "source": "USDA FDC 168409"
+      }
+    ],
+    "allergens": [],
+    "synonyms": [
+      "خيار",
+      "cucumber"
+    ],
+    "source": "USDA FoodData Central (SR Legacy)",
+    "usda_fdc_id": 168409,
+    "is_estimated": false
+  },
+  "yemeni_saltah_fahsah": {
+    "id": "yemeni_saltah_fahsah",
+    "name_ar": "سلتة / فحسة يمنية",
+    "name_en": "Yemeni Saltah / Fahsah (Stone Pot Stew)",
+    "category": "arabic",
+    "per_100g": {
+      "calories": 148.0,
+      "protein": 11.7,
+      "carbs": 7.8,
+      "fat": 7.9,
+      "fiber": 1.6,
+      "sugar": 1.5,
+      "sodium": 390.0
+    },
+    "portions_g": {
+      "small": 190,
+      "medium": 290,
+      "large": 400
+    },
+    "household_measures": [
+      {
+        "name_ar": "حرضة صغيرة",
+        "name_en": "1 small stone pot",
+        "grams": 230,
+        "source": "USDA ingredient composite"
+      },
+      {
+        "name_ar": "حرضة متوسطة",
+        "name_en": "1 medium stone pot",
+        "grams": 330,
+        "source": "USDA ingredient composite"
+      }
+    ],
+    "allergens": [],
+    "synonyms": [
+      "سلتة",
+      "سلته",
+      "فحسة",
+      "فحسه",
+      "حرضة",
+      "حلبة",
+      "saltah",
+      "fahsah"
+    ],
+    "source": "USDA Ingredient Calculation (Estimated)",
+    "usda_fdc_id": "2341247, 170457, 170026",
+    "is_estimated": true
+  }
+}

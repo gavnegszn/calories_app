@@ -1,0 +1,11 @@
+# Sahni (صحني) - Pinned ML Requirements (Python 3.13, Windows CPU)
+tensorflow-cpu==2.22.1
+keras==3.16.0
+numpy==2.5.1
+pillow==12.3.0
+scikit-learn==1.9.0
+matplotlib==3.11.1
+seaborn==0.13.2
+requests==2.34.2
+imagehash==5.0.3
+tqdm==4.70.2

@@ -1,0 +1,259 @@
+{
+  "model": "MobileNetV3Large-v6-41Classes",
+  "quantization": "fp16",
+  "tta_views": 2,
+  "input_size": 224,
+  "preprocessing": "exif_upright -> center_square_crop -> bilinear_224x224 -> float32_0_255",
+  "confidence_threshold": 0.47,
+  "multi_item_threshold": 0.48,
+  "activation": "softmax",
+  "spatial_crops": 5,
+  "classes": [
+    {
+      "index": 0,
+      "id": "apple",
+      "name_ar": "تفاح",
+      "name_en": "Apple"
+    },
+    {
+      "index": 1,
+      "id": "baklava",
+      "name_ar": "بقلاوة",
+      "name_en": "Baklava"
+    },
+    {
+      "index": 2,
+      "id": "banana",
+      "name_ar": "موز",
+      "name_en": "Banana"
+    },
+    {
+      "index": 3,
+      "id": "beef_steak",
+      "name_ar": "لحم مشوي / ستيك",
+      "name_en": "Beef Steak"
+    },
+    {
+      "index": 4,
+      "id": "bread",
+      "name_ar": "خبز",
+      "name_en": "Bread"
+    },
+    {
+      "index": 5,
+      "id": "burger",
+      "name_ar": "برجر",
+      "name_en": "Burger"
+    },
+    {
+      "index": 6,
+      "id": "cheese",
+      "name_ar": "جبن",
+      "name_en": "Cheese"
+    },
+    {
+      "index": 7,
+      "id": "cucumber",
+      "name_ar": "خيار",
+      "name_en": "Cucumber"
+    },
+    {
+      "index": 8,
+      "id": "dates",
+      "name_ar": "تمر",
+      "name_en": "Dates"
+    },
+    {
+      "index": 9,
+      "id": "eggs",
+      "name_ar": "بيض (مسلوق / مقلي)",
+      "name_en": "Eggs (Boiled / Fried)"
+    },
+    {
+      "index": 10,
+      "id": "falafel",
+      "name_ar": "فلافل",
+      "name_en": "Falafel"
+    },
+    {
+      "index": 11,
+      "id": "foul_medames",
+      "name_ar": "فول مدمس",
+      "name_en": "Foul Medames"
+    },
+    {
+      "index": 12,
+      "id": "french_fries",
+      "name_ar": "بطاطس مقلية",
+      "name_en": "French Fries"
+    },
+    {
+      "index": 13,
+      "id": "fried_chicken",
+      "name_ar": "دجاج مقلي",
+      "name_en": "Fried Chicken"
+    },
+    {
+      "index": 14,
+      "id": "grapes",
+      "name_ar": "عنب",
+      "name_en": "Grapes"
+    },
+    {
+      "index": 15,
+      "id": "grilled_chicken",
+      "name_ar": "دجاج مشوي",
+      "name_en": "Grilled Chicken"
+    },
+    {
+      "index": 16,
+      "id": "grilled_fish",
+      "name_ar": "سمك مشوي",
+      "name_en": "Grilled Fish"
+    },
+    {
+      "index": 17,
+      "id": "hummus",
+      "name_ar": "حمص",
+      "name_en": "Hummus"
+    },
+    {
+      "index": 18,
+      "id": "mango",
+      "name_ar": "مانجو",
+      "name_en": "Mango"
+    },
+    {
+      "index": 19,
+      "id": "not_food",
+      "name_ar": "ليس طعاماً",
+      "name_en": "Not Food"
+    },
+    {
+      "index": 20,
+      "id": "oats",
+      "name_ar": "شوفان",
+      "name_en": "Oatmeal"
+    },
+    {
+      "index": 21,
+      "id": "omelette",
+      "name_ar": "أومليت بيض",
+      "name_en": "Omelette"
+    },
+    {
+      "index": 22,
+      "id": "orange",
+      "name_ar": "برتقال",
+      "name_en": "Orange"
+    },
+    {
+      "index": 23,
+      "id": "pizza",
+      "name_ar": "بيتزا",
+      "name_en": "Pizza"
+    },
+    {
+      "index": 24,
+      "id": "pomegranate",
+      "name_ar": "رمان",
+      "name_en": "Pomegranate"
+    },
+    {
+      "index": 25,
+      "id": "rice",
+      "name_ar": "أرز مطبوخ",
+      "name_en": "Cooked Rice"
+    },
+    {
+      "index": 26,
+      "id": "salad",
+      "name_ar": "سلطة خضراء",
+      "name_en": "Greek Salad"
+    },
+    {
+      "index": 27,
+      "id": "samosa",
+      "name_ar": "سمبوسة",
+      "name_en": "Samosa"
+    },
+    {
+      "index": 28,
+      "id": "sandwich",
+      "name_ar": "ساندويتش",
+      "name_en": "Sandwich"
+    },
+    {
+      "index": 29,
+      "id": "shakshuka",
+      "name_ar": "شكشوكة",
+      "name_en": "Shakshuka"
+    },
+    {
+      "index": 30,
+      "id": "shawarma",
+      "name_ar": "شاورما",
+      "name_en": "Shawarma"
+    },
+    {
+      "index": 31,
+      "id": "soup",
+      "name_ar": "شوربة",
+      "name_en": "Soup"
+    },
+    {
+      "index": 32,
+      "id": "spaghetti",
+      "name_ar": "مكرونة سباغيتي",
+      "name_en": "Spaghetti"
+    },
+    {
+      "index": 33,
+      "id": "strawberry",
+      "name_ar": "فراولة",
+      "name_en": "Strawberry"
+    },
+    {
+      "index": 34,
+      "id": "sushi",
+      "name_ar": "سوشي",
+      "name_en": "Sushi"
+    },
+    {
+      "index": 35,
+      "id": "tomato",
+      "name_ar": "طماطم",
+      "name_en": "Tomato"
+    },
+    {
+      "index": 36,
+      "id": "watermelon",
+      "name_ar": "بطيخ",
+      "name_en": "Watermelon"
+    },
+    {
+      "index": 37,
+      "id": "yemeni_mandi",
+      "name_ar": "مندي دجاج يمني",
+      "name_en": "Yemeni Mandi"
+    },
+    {
+      "index": 38,
+      "id": "yemeni_masoub",
+      "name_ar": "معصوب يمني",
+      "name_en": "Yemeni Masoub"
+    },
+    {
+      "index": 39,
+      "id": "yemeni_saltah_fahsah",
+      "name_ar": "سلتة / فحسة يمنية",
+      "name_en": "Yemeni Saltah / Fahsah"
+    },
+    {
+      "index": 40,
+      "id": "yogurt",
+      "name_ar": "زبادي",
+      "name_en": "Yogurt"
+    }
+  ]
+}
